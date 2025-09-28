@@ -132,7 +132,7 @@ Diagrama de Fluxo de Dados (arquitetura):
 
 <br>
 
-### 2 - Frontend (Device Web/App)
+### 2 - Device Web/App (Frontend)
 
 | ID | Descrição | 
 |----|---|
@@ -150,7 +150,7 @@ Diagrama de Fluxo de Dados (arquitetura):
 
 <br>
 
-### 3. Authentication & Authorization API (backend)
+### 3. Authentication & Authorization API (Backend)
 
 | ID | Descrição | 
 |----|---|
@@ -168,7 +168,7 @@ Diagrama de Fluxo de Dados (arquitetura):
 
 <br>
 
-### 4. AI Assistant Service (backend)
+### 4. AI Assistant Service (Backend)
 
 | ID | Descrição | 
 |----|---|
@@ -186,12 +186,12 @@ Diagrama de Fluxo de Dados (arquitetura):
 
 <br>
 
-### 5. Document Storage (backend)
+### 5. Document Storage (Backend)
 
 | ID | Descrição | 
 |----|---|
 | T05 | Document Storage |              
-| Risco | Acesso não autorizado a documentos. <br> Alteração ou substituição de documentos. <br> Vazamento de arquivos. Acesso a documentos de outros usuários |<br> 
+| Risco | Acesso não autorizado a documentos. <br> Alteração ou substituição de documentos. <br> Vazamento de arquivos. <br> Acesso a documentos de outros usuários |
 | Impacto | Alto |
 | STRIDE | Spoofing - Tampering - Information Disclosure - Elevation of Privilege| <br>  
 
@@ -201,6 +201,61 @@ Diagrama de Fluxo de Dados (arquitetura):
 | ID | Descrição |              
 | Mitigações | Auditoria de acesso <br> Assinatura digital para integridade <br> Criptografia em repouso (AES-256) <br> Controle ACL por usuário/documento |
 | Threat | Document Storage | <br>
+
+<br>
+
+### 6. Audit Log Service (Backend)
+
+| ID | Descrição | 
+|----|---|
+| T06 | Audit Log Service |              
+| Risco | Logs ausentes ou manipuláveis. <br> Edição de logs para esconder rastros. <br> Logs com dados sensíveis não mascarados. <br> 
+| Impacto | Médio / Alto |
+| STRIDE | Repudiation - Tampering - Information Disclosure| <br>  
+
+
+| Security Controls |  | 
+|----|---|
+| ID | Descrição |              
+| Mitigações | Imutabilidade de logs <br> Criptografia e integridade (hash + assinatura) <br> Mascaramento de dados sensíveis |
+| Threat | Audit Log Service | <br>
+
+<br>
+
+### 7. User Profile Service (Backend)
+
+| ID | Descrição | 
+|----|---|
+| T07 | User Profile Service |              
+| Risco | Vazamento de perfil do usuário. <br> Alteração indevida de permissões no perfil. <br> Mudança de perfil sem registro auditável. <br> 
+| Impacto | Médio / Alto |
+| STRIDE | Information Disclosure - Elevation of Privilege - Repudiation| <br>  
+
+
+| Security Controls |  | 
+|----|---|
+| ID | Descrição |              
+| Mitigações | Controle de acesso interno <br> Política de acesso mínimo (least privilege) <br> Logs de mudanças em perfis |
+| Threat | User Profile Service | <br>
+
+<br>
+
+### 8. AI Model Inference (Backend)
+
+| ID | Descrição | 
+|----|---|
+| T08 | AI Model Inference |              
+| Risco | Respostas com dados sensíveis inesperados. <br> Modificação maliciosa do modelo ou do ambiente de execução. <br> Abuso com prompts pesados ou looping de chamadas. <br> 
+| Impacto | Médio / Alto |
+| STRIDE | Information Disclosure - Tampering - DoS| <br>  
+
+
+| Security Controls |  | 
+|----|---|
+| ID | Descrição |              
+| Mitigações | Controle de conteúdo via pós-processamento <br> Execução em contêiner/sandbox <br> AI Model Inference |
+| Threat | AI Model Inference | <br>
+
 
 
 
