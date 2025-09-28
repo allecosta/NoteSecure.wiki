@@ -1,5 +1,3 @@
-# Programa de AppSec na NoteSecure
-
 Níveis de Maturidade:
 
 * 0 → Inexistente <br>
@@ -7,7 +5,7 @@ Níveis de Maturidade:
 * 2 → Estruturado <br>
 * 3 → Otimizado <br>
 
-## 1ª Fase: Avaliação de maturidade - Report
+## Report 
 
 ### Governança
 
@@ -67,7 +65,7 @@ Maturidade Atual: Nível 0 → 1 <br>
 Problemas Críticos: Incidentes não documentados, Ambiente vulnerável e Gestão operacional frágil. <br><br>
 
 
-## 1ª Fase: Avaliação de Maturidade - Roadmap
+## Roadmap
 
 * Governança <br>
 Criar política de segurança. Mapear dados pessoais e ajustar a política de privacidade. <br> 
@@ -86,7 +84,6 @@ Criar plano (playbook) de resposta a incidentes. <br>
 Hardening (WAF e encryption). <br><br>
 
 
-***
 
 ## 2ª Fase: Secure By Design - Threat Modeling (modelagem de ameaças)
 
