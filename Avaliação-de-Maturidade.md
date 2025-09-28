@@ -5,6 +5,8 @@ Níveis de Maturidade:
 * 2 → Estruturado <br>
 * 3 → Otimizado <br>
 
+<br>
+
 ## Report 
 
 ### Governança
@@ -16,8 +18,9 @@ Níveis de Maturidade:
 | Education & Guidance| Nenhum treinamento em secure coding. | Treinamentos anuais (ex.: OWASP Top 10 para devs)  |
 
 Maturidade Atual: Nível 0 → 1 <br>
-Problemas Críticos: Falta de métricas, políticas e conscientização.
+Problemas Críticos: Falta de métricas, políticas e conscientização. 
 
+<br>
 
 ### Design
 
@@ -30,6 +33,7 @@ Problemas Críticos: Falta de métricas, políticas e conscientização.
 Maturidade Atual: Nível 0 → 1 <br>
 Problemas Críticos: Arquitetura exposta a riscos e vazamento de dados.
 
+<br>
 
 ### Implementação
 
@@ -42,6 +46,8 @@ Problemas Críticos: Arquitetura exposta a riscos e vazamento de dados.
 Maturidade Atual: Nível 0 → 1 <br>
 Problemas Críticos: Vulnerabilidades em código e configurações inseguras.
 
+<br>
+
 ### Verificação
 
 | Prática | Situação Atual | Recomendações |
@@ -53,6 +59,8 @@ Problemas Críticos: Vulnerabilidades em código e configurações inseguras.
 Maturidade Atual: Nível 0 → 1 <br>
 Problemas Críticos: Falta de testes e gestão de vulnerabilidades.
 
+<br>
+
 ### Operações
 
 | Prática | Situação Atual | Recomendações |
@@ -62,8 +70,9 @@ Problemas Críticos: Falta de testes e gestão de vulnerabilidades.
 | Operational Management | Monitoramento básico (CloudWatch) | Adicionar detecção de anomalias. |
 
 Maturidade Atual: Nível 0 → 1 <br>
-Problemas Críticos: Incidentes não documentados, Ambiente vulnerável e Gestão operacional frágil. <br><br>
+Problemas Críticos: Incidentes não documentados, Ambiente vulnerável e Gestão operacional frágil. 
 
+<br><br>
 
 ## Roadmap
 
