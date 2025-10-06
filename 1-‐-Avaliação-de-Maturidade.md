@@ -84,7 +84,7 @@ Treinar equipe em OWASP Top 10 e LGPD. <br>
 Realizar threat modeling do WorkSpace+. <br>
 Adicionar checklist de segurança no code review. <br>
 
-* Verificação
+* Verificação <br>
 Implementar SAST e DAST. <br>
 Configurar SCA para scan de dependências. <br>
 
