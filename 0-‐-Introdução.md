@@ -19,9 +19,11 @@
 
 * 3 - Implementação - DevSecOps <br>
 *Implementação de pipeline de CI/CD que integra ferramentas de SAST, SCA, IAC e mais:* <br>
-*Pipeline CI/CD com security gates integrados.* <br>
-*Toolchain de segurança (SAST, DAST, IAST, SCA).* <br>
-*Quality gates definidos com critérios objetivos.* <br>
+*Container Security: Conteinerização e aplicação de boas práticas de
+segurança.* <br>
+*Pipeline CI/CD: Security gates integrados.* <br>
+*Toolchain de segurança: SAST, DAST, IAST e SCA.* <br>
+*Quality gates: Definidos com critérios objetivos.* <br>
 
 * 4 - Verificação e operação <br>
 *Definição e aplicação de processos de verificação, como:* <br>
