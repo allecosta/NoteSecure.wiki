@@ -12,7 +12,8 @@ https://en.wikipedia.org/wiki/STRIDE_model
 
 
 Implementação (DevSecOps):
-
+https://dashboard.clerk.com/
+https://dashboard.edgestore.dev/
 
 
 Verificação e Operação:
